@@ -1,0 +1,25 @@
+/*Alle tags die in een box kunnen voorkomen !Dit moet er altijd staan voor relatieve groottes :)!*/
+*{
+    box-sizing: border-box;
+}
+
+.blok {
+    height: 50px;
+    width: 150px;
+    background: green;
+    border: 2px solid blue;
+    padding: 5px 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#blokb{
+    background: orange;
+    float: left;
+}
+
+#blokc{
+    background: purple;
+    padding: 40px;
+    /*float: right; Floats zouden niet meer gebruikt mogen worden*/
+}
